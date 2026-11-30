@@ -162,3 +162,11 @@ Renmin University of China, Beijing Institute of Technology, and Tsinghua Univer
 
 Code: [Apache License 2.0](LICENSE)  
 Dataset: See [Hugging Face dataset card](https://huggingface.co/datasets/scuuy666/OmniaBench)
+
+## OmniaBench 2.0 Collaboration
+
+Interested in contributing to OmniaBench 2.0? Scan the QR code below with WeChat to join the group for prospective collaborators.
+
+欢迎参与 OmniaBench 2.0 合作！请使用微信扫描下方二维码，加入 OmniaBench 2.0 合作招募群。
+
+<img src="assets/omniabench-2-wechat-qr.png" alt="WeChat QR code for the OmniaBench 2.0 collaboration group" width="300">
