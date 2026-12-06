@@ -4,7 +4,7 @@
 
 **Benchmarking General AI Agents Across Diverse Scenarios**
 
-[![Project Page](https://img.shields.io/badge/🌐-Project%20Page-1a73e8)](https://scuuy.github.io/OmniaBench/)
+[![Project Page](https://img.shields.io/badge/🌐-Project%20Page-1a73e8)](https://opendcai.github.io/OmniaBench/v1/)
 [![Paper](https://img.shields.io/badge/arXiv-2607.14989-b31b1b)](https://arxiv.org/abs/2607.14989)
 [![Dataset](https://img.shields.io/badge/🤗-Dataset-ffcc4d)](https://huggingface.co/datasets/scuuy666/OmniaBench)
 [![Citation](https://img.shields.io/badge/📚-Citation-6f42c1)](#citation)
@@ -50,7 +50,7 @@ GPT-5.6-Sol top the leaderboard with Overall Pass@1 of only **58.54%** and **57.
 | 8 | Qwen3.7-Max | Closed | 48.59 | 51.67 | 66.67 | 48.50 | 49.69 |
 
 See the [paper](https://arxiv.org/abs/2607.14989) for the complete benchmark and the
-[project page](https://scuuy.github.io/OmniaBench/) for the interactive leaderboard and analyses.
+[project page](https://opendcai.github.io/OmniaBench/v1/) for the interactive leaderboard and analyses.
 
 ## ✨ Highlights
 
@@ -177,9 +177,9 @@ The current release covers 15 tasks across CAD/CAE, poster design, and video rev
 contributors to bring more professional fields into the benchmark.** If you work in a domain where real problems
 hide in finished work, we would love to hear from you.
 
-- 🌐 **Project page:** [Omnia 2.0](https://york-ho.github.io/test_omnia/) (source in [`website-v2/`](website-v2/))
-- 🧩 **Browse the tasks:** [Tasks](https://york-ho.github.io/test_omnia/tasks.html)
-- ✍️ **Propose a task:** [Contribute a task](https://york-ho.github.io/test_omnia/contribute.html) — proposals are kept private; only the proposal ID and your GitHub username are listed publicly.
+- 🌐 **Project page:** [Omnia 2.0](https://opendcai.github.io/OmniaBench/) (source in [`website-v2/`](website-v2/))
+- 🧩 **Browse the tasks:** [Tasks](https://opendcai.github.io/OmniaBench/tasks.html)
+- ✍️ **Propose a task:** [Contribute a task](https://opendcai.github.io/OmniaBench/contribute.html) — proposals are kept private; only the proposal ID and your GitHub username are listed publicly.
 - 💬 **Join the discussion:** scan the QR code below with WeChat to join the Omnia 2.0 contributor group.
 
 <img src="assets/omniabench-2-wechat-qr.jpg" alt="WeChat QR code for the Omnia 2.0 contributor group" width="300">
