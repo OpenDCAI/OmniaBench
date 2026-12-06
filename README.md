@@ -13,6 +13,7 @@
 
 ## 🔔 News
 
+- 📣 **[2026-12]** **Omnia 2.0** is recruiting contributors! We are collecting proactive-problem-discovery tasks from domain experts — see [Omnia 2.0: Call for Contributors](#-omnia-20-call-for-contributors).
 - 📄 **[2026-07]** Our paper is released on arXiv!
 - 🚀 **[2026-07]** The OmniaBench codebase and dataset are released!
 
@@ -131,6 +132,7 @@ Results are written to `evaluation/results/`. More flags (resuming a run, filter
 ```text
 evaluation/  Reproducible evaluation runners, route orchestration, and scoring
 website/     Next.js project page deployed to GitHub Pages
+website-v2/  Static project page for Omnia 2.0 (proactive problem discovery)
 ```
 
 The 644-task route files are hosted on [Hugging Face](https://huggingface.co/datasets/scuuy666/OmniaBench)
@@ -163,8 +165,21 @@ Renmin University of China, Beijing Institute of Technology, and Tsinghua Univer
 Code: [Apache License 2.0](LICENSE)  
 Dataset: See [Hugging Face dataset card](https://huggingface.co/datasets/scuuy666/OmniaBench)
 
-## OmniaBench 2.0 Collaboration
+## 🤝 Omnia 2.0: Call for Contributors
 
-Interested in contributing to OmniaBench 2.0? Scan the QR code below with WeChat to join the group for prospective collaborators.
+**Omnia 2.0** is the next release of the Omnia series, focused on **proactive problem discovery**: long-horizon
+professional tasks in which something in the work is wrong, but nobody tells the agent where. The brief names only
+the goal, the materials, and the deliverable — the agent has to notice the defect, gather evidence, fix only what
+the evidence supports, and leave clean work untouched. Defect-free projects are mixed in, so false alarms count as
+much as missed problems.
 
-<img src="assets/omniabench-2-wechat-qr.png" alt="WeChat QR code for the OmniaBench 2.0 collaboration group" width="300">
+The current release covers 15 tasks across CAD/CAE, poster design, and video review, and **we are now recruiting
+contributors to bring more professional fields into the benchmark.** If you work in a domain where real problems
+hide in finished work, we would love to hear from you.
+
+- 🌐 **Project page:** [Omnia 2.0](https://york-ho.github.io/test_omnia/) (source in [`website-v2/`](website-v2/))
+- 🧩 **Browse the tasks:** [Tasks](https://york-ho.github.io/test_omnia/tasks.html)
+- ✍️ **Propose a task:** [Contribute a task](https://york-ho.github.io/test_omnia/contribute.html) — proposals are kept private; only the proposal ID and your GitHub username are listed publicly.
+- 💬 **Join the discussion:** scan the QR code below with WeChat to join the Omnia 2.0 contributor group.
+
+<img src="assets/omniabench-2-wechat-qr.jpg" alt="WeChat QR code for the Omnia 2.0 contributor group" width="300">
