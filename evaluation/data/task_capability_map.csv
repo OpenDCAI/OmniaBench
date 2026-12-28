@@ -1,0 +1,355 @@
+route,global_id,plan_scoring_labels_en,Task Understanding,Information Gathering,Planning & Decision Making,Tool Use,State Management,Office & Document Handling,Data Analysis,Code & Programmatic Operations,Interactive Collaboration,Reliability & Safety
+route1,2,Planning & Decision Making; Tool Use; Interactive Collaboration; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,0,0,1,1
+route1,19,Planning & Decision Making; Tool Use; Interactive Collaboration; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,0,0,1,1
+route1,22,Planning & Decision Making; Data Analysis; Reliability & Safety; Information Gathering; Code & Programmatic Operations; Office & Document Handling; State Management,0,1,1,0,1,1,1,1,0,1
+route1,24,Planning & Decision Making; Data Analysis; Reliability & Safety; Information Gathering; Code & Programmatic Operations; Office & Document Handling; State Management,0,1,1,0,1,1,1,1,0,1
+route1,27,Planning & Decision Making; Data Analysis; Tool Use; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,1,0,0,1
+route1,38,Tool Use; State Management; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,41,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,44,Planning & Decision Making; Tool Use; State Management; Office & Document Handling; Reliability & Safety; Interactive Collaboration,0,0,1,1,1,1,0,0,1,1
+route1,48,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,49,Planning & Decision Making; Data Analysis; Tool Use; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,1,0,0,1
+route1,51,Tool Use; State Management; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,58,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,65,Planning & Decision Making; Tool Use; Interactive Collaboration; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,0,0,1,1
+route1,69,Tool Use; State Management; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,75,Planning & Decision Making; Data Analysis; Tool Use; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,1,0,0,1
+route1,83,Planning & Decision Making; Data Analysis; Tool Use; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,1,0,0,1
+route1,86,Task Understanding; Reliability & Safety; State Management; Information Gathering; Office & Document Handling; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,87,Planning & Decision Making; Tool Use; Interactive Collaboration; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,0,0,1,1
+route1,98,Office & Document Handling; Task Understanding; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,1,0,1,1,1,1,0,0,0,1
+route1,104,Reliability & Safety; State Management; Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,112,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,117,Data Analysis; Reliability & Safety; Planning & Decision Making; Information Gathering; State Management; Tool Use,0,1,1,1,1,0,1,0,0,1
+route1,119,Office & Document Handling; Task Understanding; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,1,0,1,1,1,1,0,0,0,1
+route1,123,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,127,Data Analysis; Reliability & Safety; Planning & Decision Making; Information Gathering; State Management; Tool Use,0,1,1,1,1,0,1,0,0,1
+route1,131,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,138,Reliability & Safety; State Management; Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,140,Task Understanding; Planning & Decision Making; Tool Use; Data Analysis; Interactive Collaboration; Reliability & Safety,1,0,1,1,0,0,1,0,1,1
+route1,143,Reliability & Safety; State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration,0,0,1,1,1,0,1,0,1,1
+route1,149,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,155,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,167,Data Analysis; Office & Document Handling; Planning & Decision Making; Code & Programmatic Operations; Information Gathering; State Management,0,1,1,0,1,1,1,1,0,0
+route1,168,Reliability & Safety; Data Analysis; State Management; Planning & Decision Making; Tool Use; Information Gathering,0,1,1,1,1,0,1,0,0,1
+route1,176,Task Understanding; Tool Use; Interactive Collaboration; State Management; Reliability & Safety; Office & Document Handling,1,0,0,1,1,1,0,0,1,1
+route1,184,Data Analysis; Tool Use; Planning & Decision Making; Code & Programmatic Operations; State Management; Interactive Collaboration,0,0,1,1,1,0,1,1,1,0
+route1,186,Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis; Office & Document Handling; Reliability & Safety,0,0,1,1,0,1,1,0,1,1
+route1,189,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,191,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,204,Task Understanding; Reliability & Safety; Office & Document Handling; Information Gathering; Planning & Decision Making; State Management,1,1,1,0,1,1,0,0,0,1
+route1,211,Data Analysis; Office & Document Handling; Planning & Decision Making; Code & Programmatic Operations; Information Gathering; State Management,0,1,1,0,1,1,1,1,0,0
+route1,213,Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis; Office & Document Handling; Reliability & Safety,0,0,1,1,0,1,1,0,1,1
+route1,215,Task Understanding; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; State Management,1,0,1,1,1,0,0,0,1,1
+route1,222,Task Understanding; Reliability & Safety; State Management; Information Gathering; Planning & Decision Making; Interactive Collaboration,1,1,1,0,1,0,0,0,1,1
+route1,225,Task Understanding; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; State Management,1,0,1,1,1,0,0,0,1,1
+route1,227,Tool Use; Data Analysis; State Management; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,230,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,233,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,239,Task Understanding; Reliability & Safety; Planning & Decision Making; Information Gathering; Data Analysis; State Management,1,1,1,0,1,0,1,0,0,1
+route1,242,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,248,Reliability & Safety; Data Analysis; State Management; Planning & Decision Making; Tool Use; Information Gathering,0,1,1,1,1,0,1,0,0,1
+route1,250,State Management; Data Analysis; Planning & Decision Making; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,252,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management; Data Analysis,1,0,1,0,1,1,1,0,1,0
+route1,255,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,258,Data Analysis; Office & Document Handling; Planning & Decision Making; Code & Programmatic Operations; Information Gathering; State Management,0,1,1,0,1,1,1,1,0,0
+route1,261,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,262,Interactive Collaboration; Office & Document Handling; State Management; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,0,1,1,1,0,1,1
+route1,263,Reliability & Safety; Data Analysis; State Management; Planning & Decision Making; Tool Use; Information Gathering,0,1,1,1,1,0,1,0,0,1
+route1,266,Data Analysis; Office & Document Handling; Planning & Decision Making; Code & Programmatic Operations; Information Gathering; State Management,0,1,1,0,1,1,1,1,0,0
+route1,267,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,275,Data Analysis; Tool Use; Planning & Decision Making; Code & Programmatic Operations; State Management; Interactive Collaboration,0,0,1,1,1,0,1,1,1,0
+route1,279,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,286,Task Understanding; Tool Use; Interactive Collaboration; State Management; Reliability & Safety; Office & Document Handling,1,0,0,1,1,1,0,0,1,1
+route1,288,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,292,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,298,Interactive Collaboration; Office & Document Handling; State Management; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,0,1,1,1,0,1,1
+route1,299,Task Understanding; Office & Document Handling; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,1,1
+route1,302,Reliability & Safety; State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration,0,0,1,1,1,0,1,0,1,1
+route1,309,Data Analysis; Tool Use; Planning & Decision Making; Code & Programmatic Operations; State Management; Interactive Collaboration,0,0,1,1,1,0,1,1,1,0
+route1,316,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,319,Task Understanding; Reliability & Safety; Office & Document Handling; Information Gathering; Planning & Decision Making; State Management,1,1,1,0,1,1,0,0,0,1
+route1,323,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management; Data Analysis,1,0,1,0,1,1,1,0,1,0
+route1,325,Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis; Office & Document Handling; Reliability & Safety,0,0,1,1,0,1,1,0,1,1
+route1,327,Task Understanding; Reliability & Safety; Planning & Decision Making; Information Gathering; Data Analysis; State Management,1,1,1,0,1,0,1,0,0,1
+route1,330,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,336,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,344,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management; Data Analysis,1,0,1,0,1,1,1,0,1,0
+route1,348,Reliability & Safety; State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration,0,0,1,1,1,0,1,0,1,1
+route1,350,Reliability & Safety; Data Analysis; State Management; Planning & Decision Making; Tool Use; Information Gathering,0,1,1,1,1,0,1,0,0,1
+route1,356,State Management; Data Analysis; Planning & Decision Making; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,358,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; Task Understanding; Office & Document Handling; State Management,1,0,1,0,1,1,1,1,0,0
+route1,363,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,372,State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,378,Task Understanding; Office & Document Handling; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,1,1
+route1,384,Planning & Decision Making; Office & Document Handling; Data Analysis; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,0,1,1,1,0,1,1
+route1,390,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,0,0,1,1,1,0,1,1,0,1
+route1,391,Task Understanding; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; State Management,1,0,1,1,1,0,0,0,1,1
+route1,393,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,0,0,1,1,1,0,1,1,0,1
+route1,396,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,400,Task Understanding; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; State Management,1,0,1,1,1,0,0,0,1,1
+route1,406,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,408,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,411,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,413,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,416,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,421,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,422,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,424,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,429,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,433,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,435,Task Understanding; Information Gathering; Reliability & Safety; Office & Document Handling; State Management; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,439,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,446,Task Understanding; Information Gathering; Reliability & Safety; Office & Document Handling; State Management; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,451,Task Understanding; Reliability & Safety; Information Gathering; Office & Document Handling; Interactive Collaboration; State Management,1,1,0,0,1,1,0,0,1,1
+route1,459,Information Gathering; Task Understanding; Reliability & Safety; State Management,1,1,0,0,1,0,0,0,0,1
+route1,464,Information Gathering; Task Understanding; Reliability & Safety; State Management,1,1,0,0,1,0,0,0,0,1
+route1,468,Task Understanding; Tool Use; Office & Document Handling; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,0,1
+route1,471,Information Gathering; Planning & Decision Making; State Management; Reliability & Safety; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,476,Task Understanding; Tool Use; Office & Document Handling; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,0,1
+route1,479,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,488,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,489,Information Gathering; Planning & Decision Making; State Management; Reliability & Safety; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,493,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,496,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,499,Information Gathering; Planning & Decision Making; State Management; Reliability & Safety; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,500,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,501,Task Understanding; Tool Use; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,1,1,0,0,0,1,0
+route1,504,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,506,Task Understanding; Tool Use; Interactive Collaboration; State Management; Planning & Decision Making,1,0,1,1,1,0,0,0,1,0
+route1,509,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,513,Task Understanding; Tool Use; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,1,1,0,0,0,1,0
+route1,515,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,518,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,520,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,522,Task Understanding; Tool Use; Interactive Collaboration; State Management; Planning & Decision Making,1,0,1,1,1,0,0,0,1,0
+route1,525,Task Understanding; Office & Document Handling; Planning & Decision Making; State Management,1,0,1,0,1,1,0,0,0,0
+route1,530,Task Understanding; Tool Use; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,1,1,0,0,0,1,0
+route1,532,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,533,Task Understanding; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,1,0,0,1,1,0,0,0,1,1
+route1,535,Information Gathering; Reliability & Safety; Planning & Decision Making; State Management,0,1,1,0,1,0,0,0,0,1
+route1,539,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,542,Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,0,0,1
+route1,543,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,547,Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,0,0,1
+route1,549,Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,0,0,1
+route1,553,Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,0,0,1
+route1,555,Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,0,0,1
+route1,558,Task Understanding; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,1,0,0,1,1,0,0,0,1,1
+route1,559,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,561,Information Gathering; Reliability & Safety; Planning & Decision Making; State Management,0,1,1,0,1,0,0,0,0,1
+route1,562,Task Understanding; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,1,0,0,1,1,0,0,0,1,1
+route1,564,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,566,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,571,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,575,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,577,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,579,State Management; Reliability & Safety; Planning & Decision Making; Information Gathering; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,581,Office & Document Handling; State Management; Reliability & Safety; Interactive Collaboration; Planning & Decision Making,0,0,1,0,1,1,0,0,1,1
+route1,587,State Management; Reliability & Safety; Planning & Decision Making; Information Gathering; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,590,Interactive Collaboration; Task Understanding; State Management; Tool Use; Office & Document Handling,1,0,0,1,1,1,0,0,1,0
+route1,592,Interactive Collaboration; State Management; Reliability & Safety; Information Gathering; Tool Use,0,1,0,1,1,0,0,0,1,1
+route1,595,Interactive Collaboration; State Management; Reliability & Safety; Information Gathering; Tool Use,0,1,0,1,1,0,0,0,1,1
+route1,597,Office & Document Handling; State Management; Tool Use; Task Understanding; Reliability & Safety,1,0,0,1,1,1,0,0,0,1
+route1,603,State Management; Interactive Collaboration; Tool Use; Planning & Decision Making; Data Analysis,0,0,1,1,1,0,1,0,1,0
+route1,608,Planning & Decision Making; State Management; Tool Use; Information Gathering; Reliability & Safety,0,1,1,1,1,0,0,0,0,1
+route1,615,Reliability & Safety; Task Understanding; Office & Document Handling; Information Gathering; State Management,1,1,0,0,1,1,0,0,0,1
+route1,621,Office & Document Handling; State Management; Reliability & Safety; Interactive Collaboration; Planning & Decision Making,0,0,1,0,1,1,0,0,1,1
+route1,623,Interactive Collaboration; Office & Document Handling; State Management; Information Gathering; Planning & Decision Making; Reliability & Safety,0,1,1,0,1,1,0,0,1,1
+route1,627,Planning & Decision Making; State Management; Tool Use; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,630,Interactive Collaboration; Task Understanding; State Management; Tool Use; Office & Document Handling,1,0,0,1,1,1,0,0,1,0
+route1,631,Interactive Collaboration; State Management; Planning & Decision Making; Tool Use; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,636,Planning & Decision Making; State Management; Interactive Collaboration; Tool Use; Office & Document Handling,0,0,1,1,1,1,0,0,1,0
+route1,642,Planning & Decision Making; State Management; Interactive Collaboration; Tool Use; Office & Document Handling,0,0,1,1,1,1,0,0,1,0
+route1,643,Planning & Decision Making; State Management; Tool Use; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,647,Interactive Collaboration; Task Understanding; State Management; Tool Use; Office & Document Handling,1,0,0,1,1,1,0,0,1,0
+route1,648,Reliability & Safety; Task Understanding; Office & Document Handling; Information Gathering; State Management,1,1,0,0,1,1,0,0,0,1
+route1,652,Interactive Collaboration; State Management; Planning & Decision Making; Tool Use; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,657,Office & Document Handling; Task Understanding; Planning & Decision Making; Data Analysis; State Management,1,0,1,0,1,1,1,0,0,0
+route1,661,Interactive Collaboration; Office & Document Handling; State Management; Information Gathering; Planning & Decision Making; Reliability & Safety,0,1,1,0,1,1,0,0,1,1
+route1,663,State Management; Interactive Collaboration; Tool Use; Planning & Decision Making; Data Analysis,0,0,1,1,1,0,1,0,1,0
+route1,664,Planning & Decision Making; State Management; Tool Use; Information Gathering; Reliability & Safety,0,1,1,1,1,0,0,0,0,1
+route1,672,Task Understanding; Reliability & Safety; Office & Document Handling; Information Gathering; Planning & Decision Making; State Management,1,1,1,0,1,1,0,0,0,1
+route1,685,Task Understanding; Reliability & Safety; State Management; Information Gathering; Office & Document Handling; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,686,Interactive Collaboration; Office & Document Handling; State Management; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,0,1,1,1,0,1,1
+route1,694,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,695,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,696,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,698,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,700,Task Understanding; Information Gathering; Reliability & Safety; Office & Document Handling; State Management; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,703,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,704,Planning & Decision Making; Office & Document Handling; Tool Use; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,1,1,1,0,0,1,1
+route1,705,Task Understanding; Reliability & Safety; Information Gathering; Office & Document Handling; Interactive Collaboration; State Management,1,1,0,0,1,1,0,0,1,1
+route1,706,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,708,Office & Document Handling; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management,0,0,0,0,1,1,1,1,0,1
+route1,710,Office & Document Handling; Task Understanding; Planning & Decision Making; Data Analysis; State Management,1,0,1,0,1,1,1,0,0,0
+route1,712,Office & Document Handling; State Management; Tool Use; Task Understanding; Reliability & Safety,1,0,0,1,1,1,0,0,0,1
+route1,713,Office & Document Handling; Reliability & Safety; State Management; Information Gathering; Planning & Decision Making,0,1,1,0,1,1,0,0,0,1
+route1,717,Data Analysis; Office & Document Handling; Planning & Decision Making; Code & Programmatic Operations; Information Gathering; State Management,0,1,1,0,1,1,1,1,0,0
+route1,720,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,721,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,722,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,724,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,734,Information Gathering; Planning & Decision Making; State Management; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,1,1,1,1,0,0,1,0,1
+route1,736,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,737,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,741,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,743,Task Understanding; Information Gathering; Reliability & Safety; Office & Document Handling; State Management; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,744,Task Understanding; Reliability & Safety; Information Gathering; Office & Document Handling; Interactive Collaboration; State Management,1,1,0,0,1,1,0,0,1,1
+route1,745,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,746,Task Understanding; Reliability & Safety; Information Gathering; Office & Document Handling; Interactive Collaboration; State Management,1,1,0,0,1,1,0,0,1,1
+route1,748,Task Understanding; Information Gathering; Reliability & Safety; Office & Document Handling; State Management; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,749,Information Gathering; Planning & Decision Making; Tool Use; Data Analysis; Code & Programmatic Operations; Reliability & Safety,0,1,1,1,0,0,1,1,0,1
+route1,754,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,758,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,759,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,762,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; Task Understanding; Office & Document Handling; State Management,1,0,1,0,1,1,1,1,0,0
+route1,766,Task Understanding; Tool Use; Interactive Collaboration; State Management; Planning & Decision Making,1,0,1,1,1,0,0,0,1,0
+route1,767,Planning & Decision Making; Tool Use; State Management; Task Understanding; Office & Document Handling,1,0,1,1,1,1,0,0,0,0
+route1,769,Task Understanding; Office & Document Handling; Planning & Decision Making; State Management,1,0,1,0,1,1,0,0,0,0
+route1,771,Information Gathering; Reliability & Safety; Planning & Decision Making; State Management,0,1,1,0,1,0,0,0,0,1
+route1,776,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,777,Task Understanding; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management; Interactive Collaboration,1,0,0,0,1,0,1,1,1,1
+route1,778,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,781,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,783,Planning & Decision Making; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,784,Information Gathering; Planning & Decision Making; State Management; Reliability & Safety; Tool Use,0,1,1,1,1,0,0,0,0,1
+route1,785,Task Understanding; Tool Use; Office & Document Handling; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,0,1
+route1,787,Task Understanding; Tool Use; State Management; Interactive Collaboration; Reliability & Safety,1,0,0,1,1,0,0,0,1,1
+route1,789,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,0,1,0,1,1,0,1
+route1,791,Planning & Decision Making; State Management; Tool Use; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,0,0,1,1
+route1,793,Office & Document Handling; Task Understanding; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,801,Planning & Decision Making; Data Analysis; State Management; Information Gathering; Interactive Collaboration; Reliability & Safety,0,1,1,0,1,0,1,0,1,1
+route1,804,Planning & Decision Making; Data Analysis; Reliability & Safety; Information Gathering; Code & Programmatic Operations; Office & Document Handling; State Management,0,1,1,0,1,1,1,1,0,1
+route1,806,Task Understanding; Reliability & Safety; State Management; Information Gathering; Planning & Decision Making; Interactive Collaboration,1,1,1,0,1,0,0,0,1,1
+route1,811,Task Understanding; Reliability & Safety; Planning & Decision Making; Information Gathering; Data Analysis; State Management,1,1,1,0,1,0,1,0,0,1
+route1,813,Task Understanding; Reliability & Safety; State Management; Information Gathering; Office & Document Handling; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,814,Interactive Collaboration; State Management; Reliability & Safety; Information Gathering; Tool Use,0,1,0,1,1,0,0,0,1,1
+route1,816,Office & Document Handling; Reliability & Safety; State Management; Information Gathering; Planning & Decision Making,0,1,1,0,1,1,0,0,0,1
+route1,819,Office & Document Handling; Task Understanding; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,1,0,1,1,1,1,0,0,0,1
+route1,821,Planning & Decision Making; Data Analysis; Tool Use; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,1,0,0,1
+route1,822,Reliability & Safety; State Management; Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,824,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,825,Planning & Decision Making; Data Analysis; Reliability & Safety; Information Gathering; Code & Programmatic Operations; Office & Document Handling; State Management,0,1,1,0,1,1,1,1,0,1
+route1,827,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,828,Reliability & Safety; State Management; Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,831,Task Understanding; Reliability & Safety; State Management; Information Gathering; Office & Document Handling; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,833,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,836,Tool Use; State Management; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,837,Planning & Decision Making; Tool Use; State Management; Office & Document Handling; Reliability & Safety; Interactive Collaboration,0,0,1,1,1,1,0,0,1,1
+route1,840,Reliability & Safety; State Management; Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,841,Planning & Decision Making; Tool Use; Interactive Collaboration; Information Gathering; State Management; Reliability & Safety,0,1,1,1,1,0,0,0,1,1
+route1,842,Task Understanding; Reliability & Safety; State Management; Information Gathering; Office & Document Handling; Interactive Collaboration,1,1,0,0,1,1,0,0,1,1
+route1,843,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,844,Planning & Decision Making; Tool Use; State Management; Office & Document Handling; Reliability & Safety; Interactive Collaboration,0,0,1,1,1,1,0,0,1,1
+route1,845,Tool Use; State Management; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,1,1,0,1,0,1,1
+route1,849,Planning & Decision Making; Tool Use; State Management; Office & Document Handling; Reliability & Safety; Interactive Collaboration,0,0,1,1,1,1,0,0,1,1
+route1,853,Code & Programmatic Operations; Data Analysis; Tool Use; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,854,Office & Document Handling; Task Understanding; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,1,0,1,1,1,1,0,0,0,1
+route1,856,Office & Document Handling; Task Understanding; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,1,0,1,1,1,1,0,0,0,1
+route1,860,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,862,Planning & Decision Making; Data Analysis; Reliability & Safety; Information Gathering; Code & Programmatic Operations; Office & Document Handling; State Management,0,1,1,0,1,1,1,1,0,1
+route1,863,Planning & Decision Making; Tool Use; State Management; Office & Document Handling; Reliability & Safety; Interactive Collaboration,0,0,1,1,1,1,0,0,1,1
+route1,864,Data Analysis; Planning & Decision Making; Tool Use; Information Gathering; State Management; Interactive Collaboration,0,1,1,1,1,0,1,0,1,0
+route1,865,State Management; Data Analysis; Planning & Decision Making; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,866,Task Understanding; Reliability & Safety; Office & Document Handling; Information Gathering; Planning & Decision Making; State Management,1,1,1,0,1,1,0,0,0,1
+route1,867,Data Analysis; Reliability & Safety; Planning & Decision Making; Information Gathering; State Management; Tool Use,0,1,1,1,1,0,1,0,0,1
+route1,869,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management; Data Analysis,1,0,1,0,1,1,1,0,1,0
+route1,870,Task Understanding; Planning & Decision Making; Tool Use; Data Analysis; Interactive Collaboration; Reliability & Safety,1,0,1,1,0,0,1,0,1,1
+route1,872,State Management; Data Analysis; Planning & Decision Making; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,874,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,875,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,878,Task Understanding; Planning & Decision Making; Tool Use; Data Analysis; Interactive Collaboration; Reliability & Safety,1,0,1,1,0,0,1,0,1,1
+route1,880,Interactive Collaboration; Office & Document Handling; State Management; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,0,1,1,1,0,1,1
+route1,881,Interactive Collaboration; Office & Document Handling; State Management; Planning & Decision Making; Reliability & Safety; Data Analysis,0,0,1,0,1,1,1,0,1,1
+route1,882,Task Understanding; Planning & Decision Making; Tool Use; Data Analysis; Interactive Collaboration; Reliability & Safety,1,0,1,1,0,0,1,0,1,1
+route1,883,State Management; Data Analysis; Planning & Decision Making; Code & Programmatic Operations; Tool Use; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,884,Task Understanding; Reliability & Safety; Office & Document Handling; Information Gathering; Planning & Decision Making; State Management,1,1,1,0,1,1,0,0,0,1
+route1,887,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,890,Planning & Decision Making; Data Analysis; Interactive Collaboration; Information Gathering; Tool Use; Office & Document Handling,0,1,1,1,0,1,1,0,1,0
+route1,891,Task Understanding; Office & Document Handling; Tool Use; Information Gathering; Planning & Decision Making; Reliability & Safety,1,1,1,1,0,1,0,0,0,1
+route1,895,Data Analysis; Reliability & Safety; Planning & Decision Making; Information Gathering; State Management; Tool Use,0,1,1,1,1,0,1,0,0,1
+route1,900,Data Analysis; Reliability & Safety; Planning & Decision Making; Information Gathering; State Management; Tool Use,0,1,1,1,1,0,1,0,0,1
+route1,901,Task Understanding; Planning & Decision Making; Tool Use; Data Analysis; Interactive Collaboration; Reliability & Safety,1,0,1,1,0,0,1,0,1,1
+route1,903,Task Understanding; Planning & Decision Making; Office & Document Handling; Interactive Collaboration; State Management; Data Analysis,1,0,1,0,1,1,1,0,1,0
+route1,911,Task Understanding; Reliability & Safety; Planning & Decision Making; Information Gathering; Data Analysis; State Management,1,1,1,0,1,0,1,0,0,1
+route1,912,Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis; Office & Document Handling; Reliability & Safety,0,0,1,1,0,1,1,0,1,1
+route1,914,Planning & Decision Making; Office & Document Handling; Data Analysis; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,0,1,1,1,0,1,1
+route1,917,Task Understanding; Tool Use; Interactive Collaboration; State Management; Reliability & Safety; Office & Document Handling,1,0,0,1,1,1,0,0,1,1
+route1,918,Data Analysis; Tool Use; Planning & Decision Making; Code & Programmatic Operations; State Management; Interactive Collaboration,0,0,1,1,1,0,1,1,1,0
+route1,921,Planning & Decision Making; Tool Use; Interactive Collaboration; Data Analysis; Office & Document Handling; Reliability & Safety,0,0,1,1,0,1,1,0,1,1
+route1,922,Tool Use; Data Analysis; State Management; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,923,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,924,Task Understanding; Reliability & Safety; Planning & Decision Making; Information Gathering; Data Analysis; State Management,1,1,1,0,1,0,1,0,0,1
+route1,925,Data Analysis; Tool Use; Planning & Decision Making; Code & Programmatic Operations; State Management; Interactive Collaboration,0,0,1,1,1,0,1,1,1,0
+route1,926,Planning & Decision Making; Office & Document Handling; Data Analysis; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,0,1,1,1,0,1,1
+route1,927,Task Understanding; Office & Document Handling; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,1,1
+route1,928,Task Understanding; Tool Use; Interactive Collaboration; State Management; Reliability & Safety; Office & Document Handling,1,0,0,1,1,1,0,0,1,1
+route1,929,State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,930,Reliability & Safety; Data Analysis; State Management; Planning & Decision Making; Tool Use; Information Gathering,0,1,1,1,1,0,1,0,0,1
+route1,931,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,934,State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,935,Tool Use; Data Analysis; State Management; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,936,State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,938,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,939,Tool Use; Data Analysis; State Management; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,943,Task Understanding; Tool Use; Interactive Collaboration; State Management; Reliability & Safety; Office & Document Handling,1,0,0,1,1,1,0,0,1,1
+route1,945,Task Understanding; Office & Document Handling; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,1,1
+route1,946,Planning & Decision Making; Office & Document Handling; Data Analysis; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,0,1,1,1,0,1,1
+route1,947,State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,949,Tool Use; Data Analysis; State Management; Code & Programmatic Operations; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,950,Task Understanding; Office & Document Handling; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety,1,0,1,1,0,1,0,0,1,1
+route1,951,Tool Use; Data Analysis; Planning & Decision Making; State Management; Interactive Collaboration; Reliability & Safety,0,0,1,1,1,0,1,0,1,1
+route1,952,Planning & Decision Making; Office & Document Handling; Data Analysis; Interactive Collaboration; Reliability & Safety; State Management,0,0,1,0,1,1,1,0,1,1
+route1,953,Data Analysis; Code & Programmatic Operations; Reliability & Safety; Office & Document Handling; Planning & Decision Making; State Management,0,0,1,0,1,1,1,1,0,1
+route1,954,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; Task Understanding; Office & Document Handling; State Management,1,0,1,0,1,1,1,1,0,0
+route1,958,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Reliability & Safety; Planning & Decision Making,0,0,1,1,1,0,1,1,0,1
+route1,959,Task Understanding; Tool Use; Interactive Collaboration; Planning & Decision Making; Reliability & Safety; State Management,1,0,1,1,1,0,0,0,1,1
+route1,960,Reliability & Safety; State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration,0,0,1,1,1,0,1,0,1,1
+route1,961,Code & Programmatic Operations; Data Analysis; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,1,1,0,1
+route1,967,Reliability & Safety; State Management; Tool Use; Planning & Decision Making; Data Analysis; Interactive Collaboration,0,0,1,1,1,0,1,0,1,1
+route1,974,Task Understanding; Reliability & Safety; State Management; Information Gathering; Planning & Decision Making; Interactive Collaboration,1,1,1,0,1,0,0,0,1,1
+route1,978,Task Understanding; Planning & Decision Making; Tool Use; State Management; Information Gathering,1,1,1,1,1,0,0,0,0,0
+route1,982,Task Understanding; Planning & Decision Making; Tool Use; State Management; Information Gathering,1,1,1,1,1,0,0,0,0,0
+route1,984,Task Understanding; Planning & Decision Making; Tool Use; State Management; Information Gathering,1,1,1,1,1,0,0,0,0,0
+route1,988,Task Understanding; Planning & Decision Making; Tool Use; State Management; Information Gathering,1,1,1,1,1,0,0,0,0,0
+route1,991,Tool Use; Reliability & Safety; State Management; Task Understanding,1,0,0,1,1,0,0,0,0,1
+route1,994,Tool Use; Reliability & Safety; State Management; Task Understanding,1,0,0,1,1,0,0,0,0,1
+route1,996,Tool Use; Reliability & Safety; State Management; Task Understanding,1,0,0,1,1,0,0,0,0,1
+route1,998,Tool Use; Reliability & Safety; State Management; Task Understanding,1,0,0,1,1,0,0,0,0,1
+route1,1003,Tool Use; Reliability & Safety; State Management; Task Understanding,1,0,0,1,1,0,0,0,0,1
+route1,1004,Information Gathering; Data Analysis; Planning & Decision Making; State Management,0,1,1,0,1,0,1,0,0,0
+route1,1007,Information Gathering; Data Analysis; Planning & Decision Making; State Management,0,1,1,0,1,0,1,0,0,0
+route1,1009,Information Gathering; Data Analysis; Planning & Decision Making; State Management,0,1,1,0,1,0,1,0,0,0
+route1,1010,Office & Document Handling; State Management; Tool Use; Task Understanding; Interactive Collaboration,1,0,0,1,1,1,0,0,1,0
+route1,1011,Office & Document Handling; Interactive Collaboration; Planning & Decision Making; State Management; Tool Use,0,0,1,1,1,1,0,0,1,0
+route1,1012,Planning & Decision Making; State Management; Task Understanding; Tool Use; Interactive Collaboration,1,0,1,1,1,0,0,0,1,0
+route1,1013,Office & Document Handling; State Management; Tool Use; Task Understanding; Interactive Collaboration,1,0,0,1,1,1,0,0,1,0
+route1,1014,Planning & Decision Making; Office & Document Handling; Interactive Collaboration; Data Analysis; State Management,0,0,1,0,1,1,1,0,1,0
+route1,1015,Tool Use; State Management; Planning & Decision Making; Office & Document Handling; Reliability & Safety,0,0,1,1,1,1,0,0,0,1
+route1,1016,Office & Document Handling; Task Understanding; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,1017,Office & Document Handling; Task Understanding; Planning & Decision Making; Interactive Collaboration; State Management,1,0,1,0,1,1,0,0,1,0
+route1,1018,Planning & Decision Making; State Management; Task Understanding; Tool Use; Interactive Collaboration,1,0,1,1,1,0,0,0,1,0
+route1,1019,Planning & Decision Making; Office & Document Handling; Interactive Collaboration; Data Analysis; State Management,0,0,1,0,1,1,1,0,1,0
+route1,1020,Office & Document Handling; Interactive Collaboration; Planning & Decision Making; State Management; Tool Use,0,0,1,1,1,1,0,0,1,0
+route1,1021,Tool Use; State Management; Planning & Decision Making; Office & Document Handling; Reliability & Safety,0,0,1,1,1,1,0,0,0,1
+route1,1023,Data Analysis; Reliability & Safety; State Management; Code & Programmatic Operations; Interactive Collaboration,0,0,0,0,1,0,1,1,1,1
+route1,1027,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,0,1,0,1,1,0,1
+route1,1033,Data Analysis; Office & Document Handling; State Management; Code & Programmatic Operations; Reliability & Safety,0,0,0,0,1,1,1,1,0,1
+route1,1035,Planning & Decision Making; Data Analysis; Tool Use; Office & Document Handling; Information Gathering; Reliability & Safety,0,1,1,1,0,1,1,0,0,1
+route1,1041,Office & Document Handling; Data Analysis; Reliability & Safety; Code & Programmatic Operations; State Management,0,0,0,0,1,1,1,1,0,1
+route1,1043,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making,0,0,1,1,1,0,1,1,0,0
+route1,1050,Code & Programmatic Operations; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,1,0,1
+route1,1053,Code & Programmatic Operations; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,1,0,1
+route1,1060,Data Analysis; Office & Document Handling; State Management; Code & Programmatic Operations; Reliability & Safety,0,0,0,0,1,1,1,1,0,1
+route1,1063,Planning & Decision Making; Data Analysis; Tool Use; Office & Document Handling; Information Gathering; Reliability & Safety,0,1,1,1,0,1,1,0,0,1
+route1,1065,Data Analysis; Code & Programmatic Operations; Planning & Decision Making; State Management; Reliability & Safety,0,0,1,0,1,0,1,1,0,1
+route1,1066,Planning & Decision Making; Data Analysis; State Management; Information Gathering; Interactive Collaboration; Reliability & Safety,0,1,1,0,1,0,1,0,1,1
+route1,1069,Data Analysis; Reliability & Safety; State Management; Code & Programmatic Operations; Interactive Collaboration,0,0,0,0,1,0,1,1,1,1
+route1,1076,Code & Programmatic Operations; Tool Use; State Management; Planning & Decision Making; Reliability & Safety,0,0,1,1,1,0,0,1,0,1
+route1,1079,Data Analysis; Office & Document Handling; State Management; Code & Programmatic Operations; Reliability & Safety,0,0,0,0,1,1,1,1,0,1
+route1,1083,Data Analysis; State Management; Tool Use; Code & Programmatic Operations; Planning & Decision Making,0,0,1,1,1,0,1,1,0,0
+route1,1089,Information Gathering; Data Analysis; Planning & Decision Making; Office & Document Handling; Task Understanding,1,1,1,0,0,1,1,0,0,0
+route1,1093,Information Gathering; Data Analysis; Planning & Decision Making; Office & Document Handling; Reliability & Safety,0,1,1,0,0,1,1,0,0,1
+route1,1101,Information Gathering; Data Analysis; Planning & Decision Making; Office & Document Handling; Reliability & Safety,0,1,1,0,0,1,1,0,0,1
+route1,1102,Information Gathering; Data Analysis; Planning & Decision Making; Office & Document Handling; Task Understanding,1,1,1,0,0,1,1,0,0,0
