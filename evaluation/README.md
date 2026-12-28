@@ -86,6 +86,20 @@ the `by_level1_domain` and `by_tob_toc_toe` breakdowns from this file, matched b
 domain map, those two breakdowns fall back to `unknown`; `by_route` and `by_capability` are unaffected
 either way.
 
+## Capability labels for Figure 5a
+
+[task_capability_map.csv](data/task_capability_map.csv) contains one row for each of the 354
+Route 1 (DAG) tasks used in [Figure 5a](https://arxiv.org/abs/2607.14989). Join on
+`(route, global_id)`. Routes 2–4 are outside this analysis.
+
+- `plan_scoring_labels_en` lists the task's capability labels separated by semicolons.
+- The ten remaining columns encode the same labels as binary indicators. A value of
+  `1` means the capability applies to the task, regardless of how a model performed.
+
+For each model and capability, select tasks with a `1` in that column and average their
+normalized task scores. Multiply by 100 to express the result as a percentage. A task
+contributes once to each of its assigned capabilities. The CSV contains annotations only.
+
 ## Run
 
 Run all four routes:

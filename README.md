@@ -90,6 +90,10 @@ a task's `route` + `global_id` to recover its domain and ToB/ToC/ToE label (see
 [evaluation/README.md](evaluation/README.md#taxonomy-reference) for details). `compute_scores.py` performs
 this join automatically.
 
+The [per-task capability labels for Figure 5a](evaluation/data/task_capability_map.csv) cover
+the 354 Route 1 (DAG) tasks used in the capability analysis. Each task can have multiple labels.
+See the [evaluation guide](evaluation/README.md#capability-labels-for-figure-5a) for the schema and aggregation rule.
+
 ## 🚀 Quick start
 
 Requires **Python 3.10+**.
